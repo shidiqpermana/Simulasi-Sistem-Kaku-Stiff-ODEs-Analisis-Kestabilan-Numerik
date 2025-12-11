@@ -85,7 +85,3 @@ dengan kondisi awal $y(0) = [1, 0, 0]$.
 
 Proyek ini dibuat untuk keperluan edukasi dan penelitian.
 
-## 👤 Author
-
-Dibuat untuk praktikum pemodelan.
-
